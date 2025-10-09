@@ -3,8 +3,7 @@ import Message from '../Message/Message'
 import contacts from '../../data/contactsData'
 import { useParams } from 'react-router'
 import { ContactDetailContext } from '../../Context/ContactDetailContext'
-
-import './messagesList.css'
+import './MessagesList.css'
 import ChatHeader from '../../Components/ChatHeader/ChatHeader'
 
 const MessagesList = (props) => {
