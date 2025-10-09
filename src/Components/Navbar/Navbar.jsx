@@ -30,7 +30,7 @@ const Navbar = () => {
                 }
                 <div className="user-interface">
                     <a href=""><i className="bi bi-gear"></i></a>
-                    <a href=""><img src="../public/messi.jpg" className="user-pfp"/></a>
+                    <a href=""><img src="/messi.jpg" className="user-pfp"/></a>
                 </div>
         </header>
     )

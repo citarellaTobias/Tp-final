@@ -6,7 +6,7 @@ import WhatsAppSpinner from '../WhatsappSpinner/WhatsappSpinner'
 import './ContactList.css' 
 
 const ContactList = () => {
-    const { contactList, isContactListLoading } = useContext(ContactListContext)
+    const { contactList, isContactListLoading, onChangeSearchTerm, searchTerm} = useContext(ContactListContext)
 
     return (
         <div>
@@ -56,11 +56,25 @@ const ContactItem = (props) => {
     return (
         <Link to={'/contacto/' + contact.id} > 
         <div className='contact-item'>
-            <img src={contact.profile_img}  className='profile-img'/>
+           <div> <img src={contact.profile_img}  className='profile-img'/> </div>
             <div className='contact-item-info'>
             <h2 className='contact-name'>{contact.name}</h2>
-            <span className='contact-status'>En linea: {contact.is_connected ? 'Si' : 'No'}</span></div>
+        {contact.messages?.length > 0 && ( 
+                <span className='contact-last-message'>
+                    {contact.messages[contact.messages.length - 1].content}
+                </span>
+                )
+            }
+            
+            </div>
+            
+            <div className='contact-last-message-time'>
+                {contact.messages?.length > 0 && (
+            <span className='contact-item-timestamp' >{contact.messages[contact.messages.length - 1].timestamp}</span>        
+        )
+        }</div>
         </div>
+        
         </Link>
     )
 }

@@ -10,8 +10,14 @@ const contacts = [
             {
                 id: 1,
                 author: 'YO',
-                content: "Que tal!",
+                content: "Pablito paga la prata",
                 timestamp: '16:17'
+            },
+            {
+                id: 2,
+                author: 'Pablo',
+                content: "Dale, ya te la paso",
+                timestamp: '16:18'
             }
         ]
     },
@@ -26,7 +32,7 @@ const contacts = [
             {
                 id: 1,
                 author: 'YO',
-                content: "",
+                content: "Ganaron ayer?",
                 timestamp: '16:17'
             },
             {
@@ -180,66 +186,116 @@ const contacts = [
         messages: [
             { 
                 id: 1, 
-                author: '', 
-                content: '', 
-                timestamp: '' 
+                author: 'Valentina', 
+                content: 'Hola amigo.Cómo estás?', 
+                timestamp: '20:30' 
             },
             {
                 id: 2,
-                author: '', 
-                content: '', 
-                timestamp: ''
+                author: 'Yo', 
+                content: 'Hola Valen, bien,vos?', 
+                timestamp: '20:32'
             }
         ]
     },
     {
         id: 10,
         name: 'Lucas',
-        last_time_connected: 'ayer',
+        last_time_connected: 'Ult. vez hoy a las 11:16',
         is_connected: true,
         profile_img: '../../chat-10.webp',
         state: 'Sin ganas de hablar, pero todo en orden.',
         messages: [
             { 
                 id: 1, 
-                author: '', 
-                content: '', 
-                timestamp: '' 
+                author: 'Lucas', 
+                content: 'Hola querido, como va todo?', 
+                timestamp: '11:15' 
             },
             {
                 id: 2,
-                author: '', 
-                content: '', 
-                timestamp: ''
+                author: 'Yo', 
+                content: 'Loco, todo ok, vos?', 
+                timestamp: '11:17'
             }
         ]
     },
     {
         id: 11,
         name: 'Martina',
-        last_time_connected: '',
+        last_time_connected: 'En línea',
         is_connected: false,
         profile_img: '../../chat-11.jpg',
         state: 'En línea, pero no disponible.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            {   id: 1, 
+                author: 'Yo', 
+                content: 'Hola, Martina! ¿Cómo estás? Hace tiempo que no hablamos.', 
+                timestamp: '10:00' 
+            },
+            {
+                id: 2,
+                author: 'Martina',
+                content: 'Hola Tobi! Estoy bien, gracias. Sí, ha pasado un tiempo. ¿Y tú?',
+                timestamp: '10:05'
+            }
+        ]
     },
     {
         id: 12,
         name: 'Alejandro',
-        last_time_connected: '',
+        last_time_connected: 'En línea',
         is_connected: true,
         profile_img: '../../chat-12.jpg',
         state: 'Pausando un poco.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+                id: 1, 
+                author: 'Yo', 
+                content: 'Hola Alejandro ¿cómo estás?', 
+                timestamp: '20:00' 
+            },
+            {
+                id: 2,
+                author: 'Alejandro',
+                content: 'Hola, todo bien, gracias. ¿Y tú?',
+                timestamp: '20:05'
+            }
+        ]
     },
     {
         id: 13,
         name: 'Camila',
-        last_time_connected: '',
+        last_time_connected: 'En linea',
         is_connected: true,
         profile_img: '../../chat-13.jpeg',
         state: 'Todo pasa, siempre.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+                id: 1, 
+                author: 'Camila', 
+                content: 'Para mañana tenemos que estudiar juntos.', 
+                timestamp: '15:45' 
+            },
+            {
+                id: 2,
+                author: 'Yo',
+                content: 'Daleee',
+                timestamp: '15:50'
+            },
+            {
+                id: 3,
+                author: 'Camila',
+                content: 'A las 17 x discord?',
+                timestamp: '15:50'
+            },
+            {
+                id: 4,
+                author: 'Yo',
+                content: 'sisi, dale',
+                timestamp: '15:51'
+            }
+        ]
     },
     {
         id: 14,
@@ -248,7 +304,14 @@ const contacts = [
         is_connected: false,
         profile_img: '../../chat-14.jpg',
         state: 'Si no respondo, estoy descansando.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+                id: 1, 
+                author: '', 
+                content: '', 
+                timestamp: '' 
+            }
+        ]
     },
     {
         id: 15,
@@ -257,7 +320,14 @@ const contacts = [
         is_connected: true,
         profile_img: '../../chat-15.jpg',
         state: 'Mente en calma, corazón tranquilo.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+                id: 1, 
+                author: '', 
+                content: '', 
+                timestamp: '' 
+            }
+        ]
     },
     {
         id: 16,
@@ -266,7 +336,14 @@ const contacts = [
         is_connected: false,
         profile_img: '../../chat-16.jpeg',
         state: 'Prefiero la paz antes que tener razón.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+                id: 1, 
+                author: '', 
+                content: '', 
+                timestamp: '' 
+            }
+        ]
     },
     {
         id: 17,
@@ -275,7 +352,14 @@ const contacts = [
         is_connected: true,
         profile_img: '../../chat-17.jpg',
         state: 'Viviendo sin explicaciones.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+            id: 1, 
+            author: '', 
+            content: '', 
+            timestamp: '' 
+            }
+        ]
     },
     {
         id: 18,
@@ -284,7 +368,14 @@ const contacts = [
         is_connected: false,
         profile_img: '../../chat-18.jpg',
         state: 'Sin prisa, pero sin pausa.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+            id: 1, 
+            author: '', 
+            content: '', 
+            timestamp: '' 
+            }
+        ]
     },
     {
         id: 19,
@@ -356,7 +447,14 @@ const contacts = [
         is_connected: false,
         profile_img: '../../chat-26.jpg',
         state: 'Todo a su tiempo.',
-        messages: [{ id: 1, author: '', content: '', timestamp: '' }]
+        messages: [
+            { 
+            id: 1, 
+            author: '', 
+            content: '', 
+            timestamp: '' 
+            }
+        ]
     }
 ]
 

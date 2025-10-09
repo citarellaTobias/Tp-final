@@ -8,7 +8,7 @@ export const ContactListContext = createContext(
     //Pasar un objeto con los valores por defecto que proveera tu contexto
     {
         contactList: [],
-        isContactListLoading: false
+        isContactListLoading: false,
     }
 )
 
@@ -35,7 +35,6 @@ const ContactListContextProvider = (props) => {
         () => {
             loadContactList()
         },
-        //Si el efecto no tiene dependencia SOLO SE EJECUTARA 1 VEZ
         []
     )
 
@@ -48,7 +47,6 @@ const ContactListContextProvider = (props) => {
                 }
             }
         >
-            {/* Proveemos a todos los hijos de nuestro componente */}
             {props.children}
         </ContactListContext.Provider>
     )
@@ -56,4 +54,3 @@ const ContactListContextProvider = (props) => {
 
 export default ContactListContextProvider
 
-//REDUX = context

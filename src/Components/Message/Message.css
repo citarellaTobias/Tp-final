@@ -1,0 +1,51 @@
+.message-container {
+    display: flex;
+    width: 100%;
+    margin: 4px 0;
+}
+
+.message-container--right {
+    justify-content: flex-end;
+
+}
+
+.message-container--left {
+    justify-content: flex-start;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+}
+
+.message-bubble--right {
+    background-color: rgb(216, 252, 210); 
+    border-top-right-radius: 0;
+    color: black;
+        margin-right: 4px;
+
+}
+
+.message-bubble--left {
+    background-color: #fff;
+    border-top-left-radius: 0;
+    margin-left: 4px;
+}
+
+.message-text {
+    margin: 0;
+    word-wrap: break-word;
+
+}
+
+.message-timestamp {
+    align-self: flex-end;
+    font-size: 11px;
+    color: black;
+}

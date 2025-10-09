@@ -2,6 +2,7 @@ import { createContext, useEffect, useState } from "react";
 import { Outlet, useParams } from "react-router";
 import { getContactById } from "../services/contactService";
 
+
 export const ContactDetailContext = createContext(
     {
         isContactDetailLoading: false,
@@ -40,7 +41,7 @@ const ContactDetailContextProvider = (props) => {
         const new_message_object = {
             content: new_message,
             author: 'YO',
-            timestamp: '19:00',
+            timestamp: new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'}),
             id: contactDetailed.messages.length + 1
         }
         const messages_cloned = [...contactDetailed.messages]
