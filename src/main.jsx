@@ -6,7 +6,7 @@ import { BrowserRouter } from 'react-router'
 createRoot(
   document.getElementById('root')
 ).render(
-  /*Indoca que vamos a usar react-router en el componente App */
+  
   <BrowserRouter>
       <App />
   </BrowserRouter>

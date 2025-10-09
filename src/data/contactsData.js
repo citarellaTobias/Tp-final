@@ -4,7 +4,7 @@ const contacts = [
         name: 'Pablo',
         last_time_connected: 'Jueves a las 14:20',
         is_connected: false,
-        profile_img: '../../chat-1.jpg',
+        profile_img: '/chat-1.jpg',
         state: 'En modo silencio.',
         messages: [
             {
@@ -26,7 +26,7 @@ const contacts = [
         name: 'Juan',
         last_time_connected: 'En línea',
         is_connected: true,
-        profile_img: '../../chat-2.jpg',
+        profile_img: '/chat-2.jpg',
         state: 'Todo bien, solo cansado.',
         messages: [
             {
@@ -48,7 +48,7 @@ const contacts = [
         name:'Pedro',
         last_time_connected:'En línea',
         is_connected: true,
-        profile_img: '../../chat-3.jpg',
+        profile_img: '/chat-3.jpg',
         state: 'Pensando más de lo que debería.',
         messages: [
             {
@@ -70,7 +70,7 @@ const contacts = [
         name:'Jorge',
         last_time_connected:'En línea',
         is_connected: true,
-        profile_img: '../../chat-4.jpg',
+        profile_img: '/chat-4.jpg',
         state: 'Aprendiendo a soltar.',
         messages: [
             {
@@ -93,7 +93,7 @@ const contacts = [
         name:'Ana',
         last_time_connected:'Ayer a las 20:30',
         is_connected: false,
-        profile_img: '../../chat-5.jpg',
+        profile_img: '/chat-5.jpg',
         state: 'Enfocado en lo que importa.',
         messages: [
             {
@@ -115,7 +115,7 @@ const contacts = [
         name:'Lucia',
         last_time_connected:'En línea',
         is_connected: true,
-        profile_img: '../../chat-6.jpg',
+        profile_img: '/chat-6.jpg',
         state: 'A veces no responder también es una respuesta.',
         messages: [
             {
@@ -137,7 +137,7 @@ const contacts = [
         name: 'Sofía',
         last_time_connected: 'hoy a las 07:45',
         is_connected: false,
-        profile_img: '../../chat-7.webp',
+        profile_img: '/chat-7.webp',
         state: 'Disfrutando del momento.',
         messages: [
             { 
@@ -159,7 +159,7 @@ const contacts = [
         name: 'Mateo',
         last_time_connected: 'En línea',
         is_connected: true,
-        profile_img: '../../chat-8.webp',
+        profile_img: '/chat-8.webp',
         state: 'Dejando que todo fluya.',
         messages: [
             { 
@@ -181,7 +181,7 @@ const contacts = [
         name: 'Valentina',
         last_time_connected: 'Ayer a las 22:15',
         is_connected: false,
-        profile_img: '../../chat-9.jpg',
+        profile_img: '/chat-9.jpg',
         state: 'Trabajando en mí.',
         messages: [
             { 
@@ -203,7 +203,7 @@ const contacts = [
         name: 'Lucas',
         last_time_connected: 'Ult. vez hoy a las 11:16',
         is_connected: true,
-        profile_img: '../../chat-10.webp',
+        profile_img: '/chat-10.webp',
         state: 'Sin ganas de hablar, pero todo en orden.',
         messages: [
             { 
@@ -225,7 +225,7 @@ const contacts = [
         name: 'Martina',
         last_time_connected: 'En línea',
         is_connected: false,
-        profile_img: '../../chat-11.jpg',
+        profile_img: '/chat-11.jpg',
         state: 'En línea, pero no disponible.',
         messages: [
             {   id: 1, 
@@ -246,7 +246,7 @@ const contacts = [
         name: 'Alejandro',
         last_time_connected: 'En línea',
         is_connected: true,
-        profile_img: '../../chat-12.jpg',
+        profile_img: '/chat-12.jpg',
         state: 'Pausando un poco.',
         messages: [
             { 
@@ -268,7 +268,7 @@ const contacts = [
         name: 'Camila',
         last_time_connected: 'En linea',
         is_connected: true,
-        profile_img: '../../chat-13.jpeg',
+        profile_img: '/chat-13.jpeg',
         state: 'Todo pasa, siempre.',
         messages: [
             { 
@@ -302,7 +302,7 @@ const contacts = [
         name: 'Diego',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-14.jpg',
+        profile_img: '/chat-14.jpg',
         state: 'Si no respondo, estoy descansando.',
         messages: [
             { 
@@ -318,7 +318,7 @@ const contacts = [
         name: 'Luciano',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-15.jpg',
+        profile_img: '/chat-15.jpg',
         state: 'Mente en calma, corazón tranquilo.',
         messages: [
             { 
@@ -334,7 +334,7 @@ const contacts = [
         name: 'Fernanda',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-16.jpeg',
+        profile_img: '/chat-16.jpeg',
         state: 'Prefiero la paz antes que tener razón.',
         messages: [
             { 
@@ -350,7 +350,7 @@ const contacts = [
         name: 'Nicolás',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-17.jpg',
+        profile_img: '/chat-17.jpg',
         state: 'Viviendo sin explicaciones.',
         messages: [
             { 
@@ -366,7 +366,7 @@ const contacts = [
         name: 'Paula',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-18.jpg',
+        profile_img: '/chat-18.jpg',
         state: 'Sin prisa, pero sin pausa.',
         messages: [
             { 
@@ -382,7 +382,7 @@ const contacts = [
         name: 'Diego A.',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-19.jpeg',
+        profile_img: '/chat-19.jpeg',
         state: 'No espero nada, valoro todo.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -391,7 +391,7 @@ const contacts = [
         name: 'Mariana',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-20.jpg',
+        profile_img: '/chat-20.jpg',
         state: 'A veces desaparecer también es cuidarse.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -400,7 +400,7 @@ const contacts = [
         name: 'Santiago',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-21.jpg',
+        profile_img: '/chat-21.jpg',
         state: 'Más acción, menos palabras.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -409,7 +409,7 @@ const contacts = [
         name: 'Carolina',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-22.jpg',
+        profile_img: '/chat-22.jpg',
         state: 'En busca de equilibrio.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -418,7 +418,7 @@ const contacts = [
         name: 'Tomás',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-23.jpeg',
+        profile_img: '/chat-23.jpeg',
         state: 'Lo simple también es suficiente.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -427,7 +427,7 @@ const contacts = [
         name: 'Ariana',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-24.jpg',
+        profile_img: '/chat-24.jpg',
         state: 'Agradecido por lo bueno y por lo malo.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -436,7 +436,7 @@ const contacts = [
         name: 'Rubén',
         last_time_connected: '',
         is_connected: true,
-        profile_img: '../../chat-25.jpg',
+        profile_img: '/chat-25.jpg',
         state: 'Dejando que el tiempo hable.',
         messages: [{ id: 1, author: '', content: '', timestamp: '' }]
     },
@@ -445,7 +445,7 @@ const contacts = [
         name: 'Isabel',
         last_time_connected: '',
         is_connected: false,
-        profile_img: '../../chat-26.jpg',
+        profile_img: '/chat-26.jpg',
         state: 'Todo a su tiempo.',
         messages: [
             { 

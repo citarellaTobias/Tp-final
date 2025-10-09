@@ -14,7 +14,7 @@
     display: flex;
     flex-direction: column;
     position: relative;
-    overflow: hidden; /* contain the pseudo-element */
+    overflow: hidden; 
 }
 
 .message-screen__messages-container::before{
@@ -25,14 +25,14 @@
     background-repeat: repeat;
     background-position: center top;
     background-size: auto;
-    opacity: 0.12; /* adjust to taste */
+    opacity: 0.12; 
     z-index: 0;
     pointer-events: none;
 }
 
 .message-screen__messages-container > *{
     position: relative;
-    z-index: 1; /* ensure UI sits above the background image */
+    z-index: 1; 
 }
 .messages-form-container{
     position: absolute;

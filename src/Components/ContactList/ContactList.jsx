@@ -6,7 +6,7 @@ import WhatsAppSpinner from '../WhatsappSpinner/WhatsappSpinner'
 import './ContactList.css' 
 
 const ContactList = () => {
-    const { contactList, isContactListLoading, onChangeSearchTerm, searchTerm} = useContext(ContactListContext)
+    const { contactList, isContactListLoading} = useContext(ContactListContext)
 
     return (
         <div>
